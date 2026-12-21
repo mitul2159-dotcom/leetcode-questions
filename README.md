@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/mitul2159-dotcom/leetcode-questions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0055-jump-game](https://github.com/mitul2159-dotcom/leetcode-questions/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/mitul2159-dotcom/leetcode-questions/tree/master/0066-plus-one) |
+| [0078-subsets](https://github.com/mitul2159-dotcom/leetcode-questions/tree/master/0078-subsets) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/mitul2159-dotcom/leetcode-questions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0739-daily-temperatures](https://github.com/mitul2159-dotcom/leetcode-questions/tree/master/0739-daily-temperatures) |
 | [0867-transpose-matrix](https://github.com/mitul2159-dotcom/leetcode-questions/tree/master/0867-transpose-matrix) |
@@ -265,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/mitul2159-dotcom/leetcode-questions/tree/master/0078-subsets) |
 | [0191-number-of-1-bits](https://github.com/mitul2159-dotcom/leetcode-questions/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/mitul2159-dotcom/leetcode-questions/tree/master/0231-power-of-two) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/mitul2159-dotcom/leetcode-questions/tree/master/1684-count-the-number-of-consistent-strings) |
@@ -370,4 +372,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/mitul2159-dotcom/leetcode-questions/tree/master/0901-online-stock-span) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/mitul2159-dotcom/leetcode-questions/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
