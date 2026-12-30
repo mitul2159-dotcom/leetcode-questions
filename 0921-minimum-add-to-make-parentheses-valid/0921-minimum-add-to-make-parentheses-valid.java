@@ -1,26 +1,26 @@
 class Solution {
     public int minAddToMakeValid(String s) {
         Deque<Character> st=new ArrayDeque<>();
-        int result=0;
+        int ans=0;
         for(char ch:s.toCharArray())
         {
             if(ch=='(')
             {
-                st.push(ch);    
+                st.push(ch);
             }
             else
             {
-               if(st.isEmpty())
-               {
-                result++;
-               }
-               else
-               {
-                st.pop();
-               }
+                if(st.isEmpty())
+                {
+                    ans++;
+                }
+                else
+                {
+                    st.pop();
+                }
             }
         }
-        int finalans=result+st.size();
+        int finalans=ans+st.size();
         return finalans;
     }
 }
