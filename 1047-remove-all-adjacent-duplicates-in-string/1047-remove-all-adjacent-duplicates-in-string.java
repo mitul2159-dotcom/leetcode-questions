@@ -20,11 +20,11 @@ class Solution {
             }
         }
         StringBuilder str=new StringBuilder();
-        while(!st.isEmpty())
-        {
-            str.append(st.peek());
-            st.pop();
-        }
-        return str.reverse().toString();
+      while(!st.isEmpty())
+      {
+        str.append(st.peek());
+        st.pop();
+      }
+      return str.reverse().toString();
     }
 }
