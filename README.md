@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/mitul2159-dotcom/leetcode-questions/tree/master/0014-longest-common-prefix) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/mitul2159-dotcom/leetcode-questions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/mitul2159-dotcom/leetcode-questions/tree/master/0020-valid-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/mitul2159-dotcom/leetcode-questions/tree/master/0032-longest-valid-parentheses) |
 | [0071-simplify-path](https://github.com/mitul2159-dotcom/leetcode-questions/tree/master/0071-simplify-path) |
 | [0151-reverse-words-in-a-string](https://github.com/mitul2159-dotcom/leetcode-questions/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/mitul2159-dotcom/leetcode-questions/tree/master/0344-reverse-string) |
@@ -252,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/mitul2159-dotcom/leetcode-questions/tree/master/0020-valid-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/mitul2159-dotcom/leetcode-questions/tree/master/0032-longest-valid-parentheses) |
 | [0071-simplify-path](https://github.com/mitul2159-dotcom/leetcode-questions/tree/master/0071-simplify-path) |
 | [0234-palindrome-linked-list](https://github.com/mitul2159-dotcom/leetcode-questions/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/mitul2159-dotcom/leetcode-questions/tree/master/0394-decode-string) |
@@ -358,6 +360,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/mitul2159-dotcom/leetcode-questions/tree/master/0032-longest-valid-parentheses) |
 | [0055-jump-game](https://github.com/mitul2159-dotcom/leetcode-questions/tree/master/0055-jump-game) |
 | [1227-airplane-seat-assignment-probability](https://github.com/mitul2159-dotcom/leetcode-questions/tree/master/1227-airplane-seat-assignment-probability) |
 ## Probability and Statistics
@@ -368,6 +371,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/mitul2159-dotcom/leetcode-questions/tree/master/0020-valid-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/mitul2159-dotcom/leetcode-questions/tree/master/0032-longest-valid-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/mitul2159-dotcom/leetcode-questions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Monotonic Stack
 |  |
