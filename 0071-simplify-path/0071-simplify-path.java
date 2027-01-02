@@ -12,31 +12,32 @@ class Solution {
             {
                 continue;
             }
-            if(part.equals("..")&& st.isEmpty())
+            if(part.equals("..") && st.isEmpty())
             {
                 continue;
             }
-             if(part.equals("..")&& !st.isEmpty())
-             {
+            if(part.equals("..") && !st.isEmpty())
+            {
                 st.pop();
-             }
-             else
-             {
+            }
+            else
+            {
                 st.push(part);
-             }
+            }
         }
         if(st.isEmpty())
         {
             return "/";
         }
-        StringBuilder str=new StringBuilder();
+        else
         {
+            StringBuilder str=new StringBuilder();
             while(!st.isEmpty())
             {
-                str.append("/");
+                 str.append("/");
                 str.append(st.removeLast());
-            } 
+            }
+            return str.toString();
         }
-        return str.toString();
     }
 }
