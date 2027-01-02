@@ -5,10 +5,10 @@ class Solution {
         Deque<Integer> st=new ArrayDeque<>();
         for(int i=0;i<n;i++)
         {
-            while(!st.isEmpty()&& temperatures[i]>temperatures[st.peek()])
+            while(!st.isEmpty() && temperatures[i]>temperatures[st.peek()])
             {
                 int previousday=st.pop();
-                ans[ previousday]=i- previousday;
+                ans[previousday]=i-previousday;
             }
             st.push(i);
         }
